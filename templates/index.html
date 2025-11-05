@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Task Manager</h1>
+    <div id="auth">
+      <input id="reg_user" placeholder="username"><input id="reg_pass" placeholder="password" type="password">
+      <button id="register">Register</button><br>
+      <input id="login_user" placeholder="username"><input id="login_pass" placeholder="password" type="password">
+      <button id="login">Login</button>
+    </div>
+    <div id="app" style="display:none;">
+      <button id="logout">Logout</button>
+      <input id="task_title" placeholder="Enter task">
+      <button id="add">Add Task</button>
+      <ul id="tasks"></ul>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
